@@ -1,6 +1,6 @@
 {
-  "version": "2026-10-21.0",
-  "actualizado": "2026-10-31",
+  "version": "2026-11-18.0",
+  "actualizado": "2026-11-27",
   "fuente": "Overture Maps Foundation (datos de Meta, Microsoft, Foursquare y otros)",
   "rubros": [
     {
@@ -45,8 +45,8 @@
       "id": "amba",
       "nombre": "AMBA y La Plata",
       "archivo": "comercios-amba.json",
-      "cantidad": 17607,
-      "bytes": 3577065,
+      "cantidad": 17601,
+      "bytes": 3552296,
       "bbox": [
         -59.2,
         -35.15,
